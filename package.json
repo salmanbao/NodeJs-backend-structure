@@ -5,7 +5,7 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node bin/www.js"
+    "start": "node init && node bin/www.js"
   },
   "engines": {
     "node": "8.11.0",
@@ -19,7 +19,7 @@
   "license": "ISC",
   "dependencies": {
     "async": "^2.6.1",
-    "bcrypt": "^3.0.2",
+    "bcrypt": "^5.0.0",
     "body-parser": "^1.18.3",
     "canvas": "^2.0.1",
     "compression": "^1.7.3",
